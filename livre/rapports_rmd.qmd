@@ -72,21 +72,21 @@ Il est possible de référencer une figure dans un rapport RMarkdown. Pour ce fa
 Créer une figure avec un label :
 
 ```r
-'''{r figs, fig.cap="\\label{fig:plot1}Légende figure.", fig.width=7, fig.height=6}
+'''{r figs, fig.cap="\\label{fig-plot1}Légende figure.", fig.width=7, fig.height=6}
 # Créer la figure
 plot(data$X, data$Y)
 '''
 
-'''{r figs, fig.cap="\\label{fig:plot1}Légende figure.", fig.width=7, fig.height=6}
+'''{r figs, fig.cap="\\label{fig-plot1}Légende figure.", fig.width=7, fig.height=6}
 # Insérer une image
-![Légende figure. \label{fig:img1}]("../results/plot_lm.pdf"){width=50% height=40%}
+![Légende figure. \label{fig-img1}]("../results/plot_lm.pdf"){width=50% height=40%}
 '''
 ```
 
 Faire référence :
 
 ```r
-Je fais référence à la Figure \ref{fig:plot1} et à l'image \ref{fig:img1}.
+Je fais référence à la Figure \ref{fig-plot1} et à l'image \ref{fig-img1}.
 ```
 .center[&darr;]
 
